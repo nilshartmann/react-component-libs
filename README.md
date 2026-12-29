@@ -23,4 +23,4 @@ Please also do not forget to add your name and link to `data/contributors.txt`!
 # Contact
 
 If you have questions or comments (or need React consulting 😇), you can [contact me](https://nilshartmann.net) or find me
-on [Twitter](https://twitter.com/nilshartmann) and [Mastodon](https://norden.social/@nilshartmann)
+on [Bluesky](https://bsky.app/profile/nilshartmann.net) and [Mastodon](https://norden.social/@nilshartmann)
