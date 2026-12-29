@@ -22,7 +22,8 @@ export default function PageFooter() {
             href={"https://www.linkedin.com/in/nils-hartmann-2a5738252/"}
           >
             LinkedIn
-          </ExternalLink>
+          </ExternalLink>{" "}
+          | For robots: <ExternalLink href={"/llms.txt"}>llms.txt</ExternalLink>
         </div>
       </div>
       <div className={"flex justify-center"}>

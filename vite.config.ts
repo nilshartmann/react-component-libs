@@ -9,6 +9,10 @@ export default defineConfig({
     tanstackStart({
       pages: [
         { path: "/404", prerender: { enabled: true, outputPath: "/404.html" } },
+        {
+          path: "/llms.txt",
+          prerender: { enabled: true, outputPath: "/llms.txt" },
+        },
       ],
       prerender: { enabled: true, crawlLinks: true, failOnError: true },
     }),

@@ -21,6 +21,8 @@ contains four keys:
 Libraries that are discontinued, archived or gone are moved to `data/components-archived.txt` (same format). They are
 listed on the "Archived libraries" page.
 
+The file [`llms.txt`](https://react-libs.nilshartmann.net/llms.txt) is generated from both files during the build.
+
 Please also do not forget to add your name and link to `data/contributors.txt`!
 
 ## Development

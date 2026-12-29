@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as R404RouteImport } from './routes/404'
 import { Route as ArchivedRouteImport } from './routes/archived'
+import { Route as LlmsDottxtRouteImport } from './routes/llms[.]txt'
 import { Route as Char123CategorySlugChar125RouteImport } from './routes/{-$categorySlug}'
 
 const R404Route = R404RouteImport.update({
@@ -23,6 +24,11 @@ const ArchivedRoute = ArchivedRouteImport.update({
   path: '/archived',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LlmsDottxtRoute = LlmsDottxtRouteImport.update({
+  id: '/llms.txt',
+  path: '/llms.txt',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const Char123CategorySlugChar125Route =
   Char123CategorySlugChar125RouteImport.update({
     id: '/{-$categorySlug}',
@@ -33,30 +39,34 @@ const Char123CategorySlugChar125Route =
 export interface FileRoutesByFullPath {
   '/404': typeof R404Route
   '/archived': typeof ArchivedRoute
+  '/llms.txt': typeof LlmsDottxtRoute
   '/{-$categorySlug}': typeof Char123CategorySlugChar125Route
 }
 export interface FileRoutesByTo {
   '/404': typeof R404Route
   '/archived': typeof ArchivedRoute
+  '/llms.txt': typeof LlmsDottxtRoute
   '/{-$categorySlug}': typeof Char123CategorySlugChar125Route
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/404': typeof R404Route
   '/archived': typeof ArchivedRoute
+  '/llms.txt': typeof LlmsDottxtRoute
   '/{-$categorySlug}': typeof Char123CategorySlugChar125Route
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/404' | '/archived' | '/{-$categorySlug}'
+  fullPaths: '/404' | '/archived' | '/llms.txt' | '/{-$categorySlug}'
   fileRoutesByTo: FileRoutesByTo
-  to: '/404' | '/archived' | '/{-$categorySlug}'
-  id: '__root__' | '/404' | '/archived' | '/{-$categorySlug}'
+  to: '/404' | '/archived' | '/llms.txt' | '/{-$categorySlug}'
+  id: '__root__' | '/404' | '/archived' | '/llms.txt' | '/{-$categorySlug}'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   R404Route: typeof R404Route
   ArchivedRoute: typeof ArchivedRoute
+  LlmsDottxtRoute: typeof LlmsDottxtRoute
   Char123CategorySlugChar125Route: typeof Char123CategorySlugChar125Route
 }
 
@@ -76,6 +86,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ArchivedRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/llms.txt': {
+      id: '/llms.txt'
+      path: '/llms.txt'
+      fullPath: '/llms.txt'
+      preLoaderRoute: typeof LlmsDottxtRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/{-$categorySlug}': {
       id: '/{-$categorySlug}'
       path: '/{-$categorySlug}'
@@ -89,6 +106,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   R404Route: R404Route,
   ArchivedRoute: ArchivedRoute,
+  LlmsDottxtRoute: LlmsDottxtRoute,
   Char123CategorySlugChar125Route: Char123CategorySlugChar125Route,
 }
 export const routeTree = rootRouteImport
