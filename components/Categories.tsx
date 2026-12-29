@@ -1,18 +1,19 @@
-import { getAppData } from "@/data/get-app-data";
+import type { ICategoryDescription } from "@/data/get-app-data";
 import LinkButton from "@/components/LinkButton";
 import clsx from "clsx";
-import { H2, H3 } from "@/components/Heading";
+import { H3 } from "@/components/Heading";
 import { SidebarItem } from "@/components/GridLayout";
 type CategoriesProps = {
   active?: string;
+  categories: ICategoryDescription[];
 };
-export default function Categories({ active }: CategoriesProps) {
+export default function Categories({ active, categories }: CategoriesProps) {
   return (
     <SidebarItem>
       <div className={"text-center mb-3"}>
         <H3>Filter by Category</H3>
       </div>
-      {getAppData().map((p) => {
+      {categories.map((p) => {
         const className = clsx("text-center block", {
           "font-bold bg-primarylight": active === p.slug,
         });

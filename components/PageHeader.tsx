@@ -1,16 +1,9 @@
 import { ReactNode } from "react";
-import Image from "next/image";
-import githubLogo from "../public/github-mark.svg";
 import ExternalLink from "@/components/ExternalLink";
-import { H2 } from "@/components/Heading";
 type PageHeaderProps = {
-  actionButton: ReactNode;
   children: ReactNode;
 };
-export default function PageHeader({
-  actionButton,
-  children,
-}: PageHeaderProps) {
+export default function PageHeader({ children }: PageHeaderProps) {
   return (
     <header className={"border-b-4 border-b-grey-1 pb-4 text-grey-3"}>
       <div className={"flex items-end justify-between mb-2"}>

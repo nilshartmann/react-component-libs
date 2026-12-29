@@ -23,6 +23,15 @@ listed on the "Archived libraries" page.
 
 Please also do not forget to add your name and link to `data/contributors.txt`!
 
+## Development
+
+The site is built with [TanStack Start](https://tanstack.com/start) and prerendered to static files, so no server is
+needed to host it.
+
+- `pnpm dev`: starts the development server on port 3300. Restart it after changing one of the files in `data`.
+- `pnpm build`: builds the site. The static files are written to `dist/client`.
+- `pnpm start`: serves the static files from `dist/client` locally.
+
 # Contact
 
 If you have questions or comments (or need React consulting 😇), you can [contact me](https://nilshartmann.net) or find me

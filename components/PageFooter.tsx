@@ -5,7 +5,7 @@ export default function PageFooter() {
     <footer className={"border-t-4 border-t-grey-1 mt-4 mb-4 pt-4 space-y-3"}>
       <div className={"flex justify-center text-main "}>
         <div>
-          Built with NextJS and mantained by{" "}
+          Built with TanStack Start and mantained by{" "}
           <ExternalLink href={"https://nilshartmann.net"}>
             Nils Hartmann
           </ExternalLink>{" "}

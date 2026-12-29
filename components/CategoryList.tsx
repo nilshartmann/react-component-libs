@@ -1,9 +1,9 @@
-import { ICategoryData } from "@/data/get-app-data";
+import type { RenderedCategory } from "@/data/server-fns";
 import { H2 } from "@/components/Heading";
-import ComponentCard from "@/app/[[...categorySlug]]/ComponentCard";
+import ComponentCard from "@/components/ComponentCard";
 
 type CategoryListProps = {
-  category: ICategoryData;
+  category: RenderedCategory;
 };
 
 export default function CategoryList({ category }: CategoryListProps) {

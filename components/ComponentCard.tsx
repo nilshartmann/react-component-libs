@@ -1,17 +1,12 @@
-import { ICategoryData, IComponentData } from "@/data/get-app-data";
+import type { RenderedCategory } from "@/data/server-fns";
 import Container from "@/components/Container";
-import { remark } from "remark";
-import html from "remark-html";
 import LinkButton from "@/components/LinkButton";
 import { H3 } from "@/components/Heading";
 type CategoryProps = {
-  component: IComponentData;
+  component: RenderedCategory["components"][number];
 };
 
-export default async function ComponentCard({ component }: CategoryProps) {
-  const descriptionHtml = await remark()
-    .use(html)
-    .process(component.description);
+export default function ComponentCard({ component }: CategoryProps) {
   return (
     <Container renderAs={"article"}>
       <div className={"space-y-4"}>
@@ -30,7 +25,7 @@ export default async function ComponentCard({ component }: CategoryProps) {
           </LinkButton>
         </div>
 
-        <div dangerouslySetInnerHTML={{ __html: descriptionHtml.toString() }} />
+        <div dangerouslySetInnerHTML={{ __html: component.descriptionHtml }} />
       </div>
     </Container>
   );

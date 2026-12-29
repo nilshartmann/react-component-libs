@@ -1,11 +1,13 @@
-import { getContributors } from "@/data/get-contributors";
+import type { IContributor } from "@/data/get-contributors";
 import { H3 } from "@/components/Heading";
 import ExternalLink from "@/components/ExternalLink";
 import { SidebarItem } from "@/components/GridLayout";
 
-export default function Contributors() {
-  const contributors = getContributors();
-
+export default function Contributors({
+  contributors,
+}: {
+  contributors: IContributor[];
+}) {
   return (
     <SidebarItem>
       <div className={"text-center mb-3"}>

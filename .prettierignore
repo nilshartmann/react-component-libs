@@ -1,16 +1,11 @@
 node_modules
 pnpm-lock.yaml
 
-/build
-/public/build
+/dist
 .env
 
-.next/
 .idea/
 .vscode/
 
 # Generated:
-/app/styles/app.css
-/app/styles/tailwind.css
-/styles/google-fonts.css
-/styles/google-fonts.css
+/src/routeTree.gen.ts

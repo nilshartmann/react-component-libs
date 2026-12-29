@@ -19,6 +19,6 @@
 /* inline: --font-nunito is only defined below <body>, not on :root */
 @theme inline {
   --font-sans:
-    var(--font-nunito), ui-sans-serif, system-ui, sans-serif,
+    "Nunito Sans Variable", ui-sans-serif, system-ui, sans-serif,
     "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 }

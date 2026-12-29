@@ -1,0 +1,8 @@
+# The site is fully prerendered, so it is deployed as static files only
+# (without Netlify's TanStack Start plugin, which would add a server function).
+[build]
+  command = "pnpm build"
+  publish = "dist/client"
+
+[build.environment]
+  NODE_VERSION = "26"

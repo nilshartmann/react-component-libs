@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import Link from "next/link";
+import { Link } from "@tanstack/react-router";
 import clsx from "clsx";
 
 type ButtonProps = {
@@ -25,8 +25,8 @@ export default function LinkButton({
         { "mt-1 border-2 py-1 px-3 text-sm": small },
         additionalClassnames,
       )}
-      prefetch={false}
-      href={to}
+      preload={false}
+      to={to}
     >
       {children}
     </Link>
