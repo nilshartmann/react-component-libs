@@ -718,3 +718,75 @@ Category:Resources
 Tags:
 Description: List of React Dashboards Apps
 ---
+Name: agent-browser
+URL: https://github.com/vercel-labs/agent-browser
+Category: AI Coding Tools
+Tags:
+Description: Browser automation **CLI** for coding agents by Vercel, with a dedicated command for debugging React apps
+---
+Name: Chrome DevTools for agents
+URL: https://developer.chrome.com/docs/devtools/agents
+Category: AI Coding Tools
+Tags:
+Description: Gives coding agents access to **Chrome DevTools** via MCP server or CLI. Works with any web app
+---
+Name: next-devtools-mcp
+URL: https://nextjs.org/docs/app/guides/mcp
+Category: AI Coding Tools
+Tags:
+Description: MCP server that connects coding agents to the **Next.js** dev server (Next.js 16 and later)
+---
+Name: Next.js Skills
+URL: https://skills.sh/vercel/next.js
+Category: AI Coding Tools
+Tags:
+Description: Collection of agent skills for **Next.js** by Vercel
+---
+Name: React Best Practices
+URL: https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices
+Category: AI Coding Tools
+Tags:
+Description: Agent skill with **performance rules** for React by Vercel
+---
+Name: react-devtools-cdt-mcp
+URL: https://react.dev/reference/dev-tools/react-devtools-cdt-mcp
+Category: AI Coding Tools
+Tags:
+Description: Exposes component tree, props, hooks and render timing to coding agents. Used together with **Chrome DevTools for agents** (experimental)
+---
+Name: React Doctor
+URL: https://react.doctor
+Category: AI Coding Tools
+Tags:
+Description: CLI and agent skill that **checks React code** for correctness, performance, security and accessibility (modified MIT license with restrictions)
+---
+Name: React Grab
+URL: https://github.com/aidenybai/react-grab
+Category: AI Coding Tools
+Tags:
+Description: Select an element in your running app and copy its **component stack and source location** for your coding agent
+---
+Name: Replay MCP
+URL: https://docs.replay.io/basics/replay-mcp/overview
+Category: AI Coding Tools
+Tags:
+Description: Hosted MCP server for **time-travel debugging** of Replay recordings, including React render analysis (API key needed for private recordings)
+---
+Name: shadcn MCP
+URL: https://ui.shadcn.com/docs/mcp
+Category: AI Coding Tools
+Tags:
+Description: MCP server to browse, search and install components from **shadcn/ui** and other registries
+---
+Name: Storybook MCP
+URL: https://storybook.js.org/docs/ai/mcp/overview
+Category: AI Coding Tools
+Tags:
+Description: Gives coding agents access to component docs, story previews and tests in **Storybook**
+---
+Name: TanStack AI
+URL: https://tanstack.com/ai
+Category: Other
+Tags:
+Description: Type-safe library for building **AI chats and agents** into your app, with React hooks like `useChat`. Also provides [agent skills](https://tanstack.com/ai/latest/docs/getting-started/agent-skills)
+---
