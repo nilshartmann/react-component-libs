@@ -136,3 +136,39 @@ URL: https://github.com/digiaonline/react-foundation
 Category:Bootstrap and Foundation
 Tags:Foundation
 Description: React Components for ZURB **Foundation** Framework
+---
+Name: NativeBase
+URL: https://nativebase.io/
+Category:Component libraries and Design Systems
+Tags:
+Description: Mobile-first, accessible components to build consistent UI across Android, iOS and Web (also for React Native)
+---
+Name: Reakit
+URL: https://reakit.io/
+Category:Component libraries and Design Systems
+Tags:
+Description: **Accessible** UI components for React
+---
+Name: shoelace
+URL: https://shoelace.style/
+Category:Component libraries and Design Systems
+Tags:
+Description: Component library built with Web Components, with first-class React support 
+---
+Name: react-beautiful-dnd
+URL: https://github.com/atlassian/react-beautiful-dnd
+Category:Specialized components
+Tags:
+Description: **Drag'n'Drop** components for React built by Atlassian
+---
+Name: video-react
+URL: https://video-react.js.org/
+Category:Specialized components
+Tags:
+Description: HTML5-based **video player** with React
+---
+Name: React Form
+URL: https://www.npmjs.com/package/react-form
+Category:Forms
+Tags:
+Description: form framework including validation etc

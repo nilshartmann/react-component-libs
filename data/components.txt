@@ -76,6 +76,12 @@ Category: Brand Design Systems
 Tags:
 Description: Design system of **JSTOR**
 ---
+Name: react-stripe-js
+URL: https://github.com/stripe/react-stripe-js
+Category: Brand Design Systems
+Tags:
+Description: React components for Stripe.js and **Stripe Elements**
+---
 Name: Ring UI
 URL: https://github.com/JetBrains/ring-ui
 Category: Brand Design Systems
@@ -172,11 +178,11 @@ Category:Component libraries and Design Systems
 Tags:
 Description: customizable components and hooks for building accessible web apps
 ---
-Name: NativeBase
-URL: https://nativebase.io/
+Name: gluestack-ui
+URL: https://github.com/gluestack/gluestack-ui
 Category:Component libraries and Design Systems
 Tags:
-Description: Mobile-first, accessible components to build consistent UI across Android, iOS and Web (also for React Native)
+Description: Copy-paste components for React and React Native, styled with **Tailwind CSS** (NativeWind). Successor of NativeBase
 ---
 Name: Patternfly
 URL: https://www.patternfly.org/
@@ -208,11 +214,11 @@ Category:Component libraries and Design Systems
 Tags:
 Description: suite of React components
 ---
-Name: Reakit
-URL: https://reakit.io/
+Name: Ariakit
+URL: https://ariakit.com/
 Category:Component libraries and Design Systems
 Tags:
-Description: **Accessible** UI components for React
+Description: **Accessible** lower-level UI components for React. Successor of Reakit
 ---
 Name: Semantic UI
 URL: https://react.semantic-ui.com
@@ -220,11 +226,11 @@ Category:Component libraries and Design Systems
 Tags:
 Description: **Semantic UI** integration for React
 ---
-Name: shoelace
-URL: https://shoelace.style/
+Name: Web Awesome
+URL: https://webawesome.com/
 Category:Component libraries and Design Systems
 Tags:
-Description: Component library built with Web Components, with first-class React support 
+Description: Library of Web Components that works with any framework. Successor of Shoelace
 ---
 Name: Tamagui
 URL: https://tamagui.dev/
@@ -376,11 +382,11 @@ Category:Specialized components
 Tags:
 Description: load, crop and preview **avatars** with React 
 ---
-Name: react-beautiful-dnd
-URL: https://github.com/atlassian/react-beautiful-dnd
+Name: Pragmatic drag and drop
+URL: https://github.com/atlassian/pragmatic-drag-and-drop
 Category:Specialized components
 Tags:
-Description: **Drag'n'Drop** components for React built by Atlassian
+Description: **Drag'n'Drop** library by Atlassian, works with any tech stack. Successor of react-beautiful-dnd
 ---
 Name: react-collapsed
 URL: https://github.com/roginfarrer/collapsed
@@ -448,11 +454,11 @@ Category:Specialized components
 Tags:
 Description: Components for efficiently rendering large lists and tabular data
 ---
-Name: video-react
-URL: https://video-react.js.org/
+Name: Video.js
+URL: https://videojs.org/
 Category:Specialized components
 Tags:
-Description: HTML5-based **video player** with React
+Description: **Video player** for React and HTML. Successor of video-react
 ---
 Name: Verbum
 URL: https://github.com/ozanyurtsever/verbum
@@ -460,11 +466,11 @@ Category:Specialized components
 Tags:
 Description: fully flexible text editor 
 ---
-Name: Framer Motion
-URL: https://www.framer.com/motion/
+Name: Motion
+URL: https://motion.dev/
 Category:Animations
 Tags:
-Description: **fluid animations** for the web, across desktop and mobile.
+Description: **fluid animations** for the web, across desktop and mobile. Previously known as **Framer Motion**
 ---
 Name: react-spring
 URL: https://www.react-spring.dev/
@@ -508,11 +514,11 @@ Category:Forms
 Tags:
 Description: Hook-based Forms with Validation etc.
 ---
-Name: React Form
-URL: https://react-form.js.org/#/
+Name: TanStack Form
+URL: https://tanstack.com/form
 Category:Forms
 Tags:
-Description: form framework including validation etc
+Description: Headless and type-safe **form state management**. Successor of React Form
 ---
 Name: Redux Form
 URL: https://redux-form.com
