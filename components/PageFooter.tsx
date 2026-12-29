@@ -10,8 +10,8 @@ export default function PageFooter() {
             Nils Hartmann
           </ExternalLink>{" "}
           |{" "}
-          <ExternalLink href={"https://twitter.com/nilshartmann"}>
-            Twitter
+          <ExternalLink href={"https://bsky.app/profile/nilshartmann.net"}>
+            Bluesky
           </ExternalLink>{" "}
           |{" "}
           <ExternalLink href={"https://norden.social/@nilshartmann"}>

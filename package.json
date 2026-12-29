@@ -9,7 +9,7 @@
   "scripts": {
     "dev": "next dev -p 3100",
     "build": "next build",
-    "start": "next start",
+    "start": "pnpm dlx serve@14 out",
     "lint": "eslint .",
     "format:write": "prettier --write .",
     "format:check": "prettier --check ."
