@@ -7,7 +7,7 @@
     "node": "26.x"
   },
   "scripts": {
-    "dev": "next dev -p 3100",
+    "dev": "next dev -p 3300",
     "build": "next build",
     "start": "pnpm dlx serve@14 out",
     "lint": "eslint .",
