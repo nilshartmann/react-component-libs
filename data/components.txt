@@ -622,6 +622,12 @@ Category:Hooks
 Tags:
 Description: Library with various hooks for different purposes
 ---
+Name: TanStack Hotkeys
+URL: https://tanstack.com/hotkeys
+Category:Hooks
+Tags:
+Description: Type-safe **keyboard shortcuts** with hooks like `useHotkey`. Supports scopes, different keyboard layouts and user-defined shortcuts
+---
 Name: useHooks
 URL: https://usehooks.com/
 Category:Hooks
