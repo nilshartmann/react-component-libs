@@ -1,14 +1,8 @@
 Name: Atlas Kit
-URL: https://atlaskit.atlassian.com/
+URL: https://atlassian.design/components
 Category: Brand Design Systems
 Tags:
 Description: Atlassian's official UI library, built according to the **Atlassian Design** Guidelines (ADG)
----
-Name: Audi
-URL: https://react.ui.audi/
-Category: Brand Design Systems
-Tags:
-Description: **Audi** design system
 ---
 Name: Auro
 URL: https://auro.alaskaair.com
@@ -23,31 +17,19 @@ Tags:
 Description: **Uber** React component library
 ---
 Name: Carbon
-URL: https://github.com/carbon-design-system/carbon/tree/master/packages/react
+URL: https://github.com/carbon-design-system/carbon/tree/main/packages/react
 Category: Brand Design Systems
 Tags:
 Description: **IBM**s Design System
 ---
-Name: Declathon Vitamin
-URL: https://github.com/Decathlon/vitamin-web/tree/main/packages/sources/react
-Category: Brand Design Systems
-Tags:
-Description: **Declathon** Vitamin Design System
----
-Name: Dell
-URL: https://www.delldesignsystem.com/
-Category: Brand Design Systems
-Tags:
-Description: Design Systems (React components currently only in backlog)
----
 Name: Deutsche Bahn
-URL: https://dpp.bahn-x.de/components
+URL: https://design-system.deutschebahn.com/
 Category: Brand Design Systems
 Tags:
 Description: **Deutsche Bahn** design system 
 ---
 Name: Elastic UI framework
-URL: https://elastic.github.io/eui/#/
+URL: https://eui.elastic.co/
 Category: Brand Design Systems
 Tags:
 Description: Design Library by **Elastic** used by their own products
@@ -71,7 +53,7 @@ Tags:
 Description: **Pinterest** design language components
 ---
 Name: GitHub Primer Components
-URL: https://primer.style/components/
+URL: https://primer.style/product/components/
 Category: Brand Design Systems
 Tags:
 Description: React Components for **GitHub** Design System called "Primer"
@@ -94,47 +76,29 @@ Category: Brand Design Systems
 Tags:
 Description: Design system of **JSTOR**
 ---
-Name: react-stripe-elements
-URL: https://github.com/stripe/react-stripe-elements
-Category: Brand Design Systems
-Tags:
-Description: React components for Stripe.js and **Stripe Elements**
----
 Name: Ring UI
 URL: https://github.com/JetBrains/ring-ui
 Category: Brand Design Systems
 Tags:
 Description: **JetBrains** UI components
 ---
-Name: Shopify Polaris
-URL: https://polaris.shopify.com/
-Category: Brand Design Systems
-Tags:
-Description: **Shopify**’s product component library
----
 Name: Spectrum
-URL: https://react-spectrum.adobe.com/react-spectrum/Flex.html
+URL: https://react-spectrum.adobe.com/
 Category: Brand Design Systems
 Tags:
 Description: Implementation of Spectrum, **Adobe**’s design system
 ---
 Name: Webex
-URL: https://momentum.design/components
+URL: https://momentum.design/
 Category: Brand Design Systems
 Tags:
 Description: **Webex** design system by Cisco
----
-Name: Workbench
-URL: https://workbench.gusto.com/
-Category: Brand Design Systems
-Tags:
-Description: Design system for **Gusto**'s platform
 ---
 Name: AgnosticUI
 URL: https://www.agnosticui.com/
 Category:Component libraries and Design Systems
 Tags:
-Description: Accessible React component primitives (also work with Vue, Svelte and Angular)
+Description: Accessible React component primitives, copied into your project via CLI (also work with Vue, Svelte and Angular)
 ---
 Name: Ant Design
 URL: https://ant.design/docs/react/introduce
@@ -143,7 +107,7 @@ Tags:
 Description: A complete Design System (and implementation in React)
 ---
 Name: Blueprint
-URL: http://blueprintjs.com/
+URL: https://blueprintjs.com/
 Category:Component libraries and Design Systems
 Tags:
 Description: A react-based UI Toolkit for the Web
@@ -160,32 +124,26 @@ Category:Component libraries and Design Systems
 Tags:
 Description: Prebuilt **Chakra UI** components that are commonly used in web applications
 ---
-Name: Clarity
-URL: https://core.clarity.design/get-started/
-Category:Component libraries and Design Systems
-Tags:
-Description: "enterprise-focused design system with a core design principle of inclusion" by VMware
----
 Name: Evergreen
 URL: https://evergreen.segment.com/
 Category:Component libraries and Design Systems
 Tags:
 Description: Design system with React Components
 ---
-Name: Formatic UI
+Name: Fomantic UI
 URL: https://fomantic-ui.com/
 Category:Component libraries and Design Systems
 Tags:
 Description: community fork of **Semantic UI**  
 ---
 Name: Framework7
-URL: https://framework7.io/): for building iOS, Android and Desktop (Electron
+URL: https://framework7.io/
 Category:Component libraries and Design Systems
 Tags:
-Description: apps. React components included.
+Description: for building iOS, Android and Desktop (Electron) apps. React components included.
 ---
 Name: Grommet
-URL: http://grommet.io/
+URL: https://grommet.io/
 Category:Component libraries and Design Systems
 Tags:
 Description: A design system made for React.js
@@ -214,12 +172,6 @@ Category:Component libraries and Design Systems
 Tags:
 Description: customizable components and hooks for building accessible web apps
 ---
-Name: Magnus UI
-URL: https://magnus-ui.com/
-Category:Component libraries and Design Systems
-Tags:
-Description: Utility-First UI framework for **React Native**
----
 Name: NativeBase
 URL: https://nativebase.io/
 Category:Component libraries and Design Systems
@@ -233,7 +185,7 @@ Tags:
 Description: open source design system by RedHat
 ---
 Name: PrimeReact
-URL: https://www.primefaces.org/primereact/#/
+URL: https://primereact.dev/
 Category:Component libraries and Design Systems
 Tags:
 Description: Official **PrimeFaces** components for React
@@ -243,18 +195,6 @@ URL: https://radix-ui.com/
 Category:Component libraries and Design Systems
 Tags:
 Description: Radix Primitives is a low-level UI component library with a **focus on accessibility**
----
-Name: RBX
-URL: https://dfee.github.io/rbx/
-Category:Component libraries and Design Systems
-Tags:
-Description: **Bulma** UI Framework for React 
----
-Name: React-Elemental
-URL: https://linkiwi.github.io/react-elemental-docs/
-Category:Component libraries and Design Systems
-Tags:
-Description: Modern, flat UI library for React
 ---
 Name: Reactivesearch
 URL: https://opensource.appbase.io/reactivesearch/
@@ -274,12 +214,6 @@ Category:Component libraries and Design Systems
 Tags:
 Description: **Accessible** UI components for React
 ---
-Name: Rebass
-URL: http://jxnblk.com/rebass/
-Category:Component libraries and Design Systems
-Tags:
-Description: Functional React UI component library, built with styled-components
----
 Name: Semantic UI
 URL: https://react.semantic-ui.com
 Category:Component libraries and Design Systems
@@ -293,10 +227,10 @@ Tags:
 Description: Component library built with Web Components, with first-class React support 
 ---
 Name: Tamagui
-URL: https://tamagui.dev/): universal design system (also for React Native)
+URL: https://tamagui.dev/
 Category:Component libraries and Design Systems
 Tags:
-Description: with **compiled inline styles** 
+Description: universal design system (also for React Native) with **compiled inline styles**
 ---
 Name: Dripsy
 URL: https://www.dripsy.xyz/
@@ -305,7 +239,7 @@ Tags:
 Description: Unstyled, responsive UI primitives for React and React Native 
 ---
 Name: Headless UI
-URL: https://headlessui.dev/
+URL: https://headlessui.com/
 Category:"Headless" UI frameworks
 Tags:
 Description: fully accessible UI components, designed to integrate beautifully with **Tailwind CSS**
@@ -323,16 +257,10 @@ Tags:
 Description: UI-lib agnostic CSS-in-JS-library with React support
 ---
 Name: Griffel
-URL: https://griffel.js.org/): CSS-in-JS lib by Microsoft (used in FluentUI
+URL: https://griffel.js.org/
 Category:"Headless" UI frameworks
 Tags:
-Description: with ahead-of-time compilation
----
-Name: stitches
-URL: https://stitches.dev/
-Category:"Headless" UI frameworks
-Tags:
-Description: Styling Libary
+Description: CSS-in-JS lib by Microsoft (used in FluentUI) with ahead-of-time compilation
 ---
 Name: Styled Components
 URL: https://styled-components.com/
@@ -347,34 +275,16 @@ Tags:
 Description: Themeable design systems
 ---
 Name: Material-UI
-URL: https://material-ui-next.com/
+URL: https://mui.com/material-ui/
 Category:"Headless" UI frameworks
 Tags:Material-UI
 Description: **Material UI** components for React
----
-Name: React Material Web Components
-URL: https://github.com/jamesmfriedman/rmwc
-Category:"Headless" UI frameworks
-Tags:Material-UI
-Description: React wrapper around Google **Material Design** Components
----
-Name: MD Components
-URL: https://hbm.github.io/md-components/
-Category:"Headless" UI frameworks
-Tags:Material-UI
-Description: **Material Design** React Components
----
-Name: Polythene
-URL: https://github.com/ArthurClemens/polythene
-Category:"Headless" UI frameworks
-Tags:Material-UI
-Description: Material Design component library
 ---
 Name: reactstrap
 URL: https://reactstrap.github.io/
 Category:Bootstrap and Foundation
 Tags:Bootstrap
-Description: React Components for **Bootstrap 4** 
+Description: React Components for **Bootstrap 5** 
 ---
 Name: React Bootstrap
 URL: https://react-bootstrap.github.io/
@@ -382,14 +292,8 @@ Category:Bootstrap and Foundation
 Tags:Bootstrap
 Description: **Bootstrap** rewritten in React 
 ---
-Name: React Foundation
-URL: https://react.foundation/
-Category:Bootstrap and Foundation
-Tags:Foundation
-Description: React Components for ZURB **Foundation** Framework
----
 Name: react-grid-layout
-URL: https://github.com/STRML/react-grid-layout
+URL: https://github.com/react-grid-layout/react-grid-layout
 Category:Layout
 Tags:
 Description: **draggable and resizable** grid layout
@@ -407,18 +311,11 @@ Tags:
 Description: datagrid component built with React, Typescript and the jQWidgets framework 
 ---
 Name: React DataGrid
-URL: http://adazzle.github.io/react-data-grid/
+URL: https://comcast.github.io/react-data-grid/
 Category:Data Grids and Tables
 Tags:
 Description: Excel-like grid component built with React
 ---
-Name: React Grid
-URL: https://devexpress.github.io/devextreme-reactive/react/grid/
-Category:Data Grids and Tables
-Tags:
-Description: Grid for Bootstrap and Material-UI
----
-React Data Grid
 Name: TanStack Table
 URL: https://tanstack.com/table
 Category:Data Grids and Tables
@@ -432,7 +329,7 @@ Tags:
 Description: library for building declarative **multi-step flows**
 ---
 Name: AirBnB react-dates
-URL: https://github.com/airbnb/react-dates
+URL: https://github.com/react-dates/react-dates
 Category:Specialized components
 Tags:
 Description: An easily internationalizable, mobile-friendly **datepicker** library for the web
@@ -456,7 +353,7 @@ Tags:
 Description: A drag-n-drop **email editor** by Unlayer
 ---
 Name: Lexical
-URL: https://github.com/facebook/lexical
+URL: https://github.com/meta/lexical
 Category:Specialized components
 Tags:
 Description: dependency-free text editor framework that allows developers to build powerful, simple and complex, editor surfaces
@@ -473,7 +370,7 @@ Category:Specialized components
 Tags:
 Description: **Pagination** components
 ---
-Name: react-avatar
+Name: react-avatar-edit
 URL: https://github.com/kirill3333/react-avatar
 Category:Specialized components
 Tags:
@@ -486,19 +383,19 @@ Tags:
 Description: **Drag'n'Drop** components for React built by Atlassian
 ---
 Name: react-collapsed
-URL: https://github.com/roginfarrer/react-collapsed
+URL: https://github.com/roginfarrer/collapsed
 Category:Specialized components
 Tags:
 Description: custom-hook for creating flexible and accessible **expand/collapse components**
 ---
 Name: react-command-palette
-URL: https://github.com/asabaylus/react-command-palette): A **comand palette** (for example like in VS Code
+URL: https://github.com/asabaylus/react-command-palette
 Category:Specialized components
 Tags:
-Description: component for react
+Description: A **command palette** (for example like in VS Code) component for react
 ---
 Name: react-cropper
-URL: http://roadmanfong.github.io/react-cropper/
+URL: https://react-cropper.github.io/react-cropper/
 Category:Specialized components
 Tags:
 Description: **Image cropper** component for React
@@ -516,13 +413,13 @@ Tags:
 Description: display **PDF** files
 ---
 Name: React Select
-URL: http://jedwatson.github.io/react-select/
+URL: https://react-select.com/
 Category:Specialized components
 Tags:
 Description: **Select Input** component with multiselect, autocomplete and ajax support
 ---
 Name: React Spinners
-URL: https://www.react-spinners.com/
+URL: https://www.davidhu.io/react-spinners/
 Category:Specialized components
 Tags:
 Description: Collection of **Spinner (Loading indicators...)** components for React
@@ -532,12 +429,6 @@ URL: https://catc.github.io/react-timekeeper/
 Category:Specialized components
 Tags:
 Description: **Time picker** based on the style of the Android Google Keep app
----
-Name: React Timeline
-URL: https://react-timeline.com
-Category:Specialized components
-Tags:
-Description: Responsive **Timeline** components for React
 ---
 Name: react-sidebar-ui
 URL: https://github.com/Svetloslav15/react-sidebar-ui
@@ -575,42 +466,24 @@ Category:Animations
 Tags:
 Description: **fluid animations** for the web, across desktop and mobile.
 ---
-Name: react-animation
-URL: https://nearform.github.io/react-animation/
-Category:Animations
-Tags:
-Description: components and **pre-built animations**
----
-Name: react-animations
-URL: https://github.com/FormidableLabs/react-animations
-Category:Animations
-Tags:
-Description: animations for **inline style libraries**
----
 Name: react-spring
-URL: https://www.react-spring.io/
+URL: https://www.react-spring.dev/
 Category:Animations
 Tags:
 Description: **spring-physics** based animation library
 ---
 Name: highcharts-react
-URL: https://www.npmjs.com/package/highcharts-react-official
+URL: https://github.com/highcharts/highcharts-react
 Category:Charts and Diagrams
 Tags:
 Description: Official **Highcharts** react components
----
-Name: React Chart
-URL: https://devexpress.github.io/devextreme-reactive/react/chart/
-Category:Charts and Diagrams
-Tags:
-Description: React Chart for **Bootstrap and Material-UI**
 ---
 Name: React Dynamic Charts
 URL: https://dsternlicht.github.io/react-dynamic-charts/
 Category:Charts and Diagrams
 Tags:
 Description: **animated dynamic charts** to visualize your visualize your data
---
+---
 Name: react-flow-chart
 URL: https://github.com/MrBlenny/react-flow-chart
 Category:Charts and Diagrams
@@ -684,7 +557,7 @@ Tags:
 Description: A scalable set of icons by GitHub
 ---
 Name: react-icons
-URL: https://react-icons.github.io/
+URL: https://react-icons.github.io/react-icons/
 Category:Icon Libs
 Tags:
 Description: popular icons for react (from various sources)
@@ -707,14 +580,8 @@ Category:Other
 Tags:
 Description: **Dashboard, Admin, Analytics template** for React (based on Bootstrap)
 ---
-Name: ThemeUI
-URL: https://theme-ui.com/
-Category:Other
-Tags:
-Description: Build themeable apps with React
----
 Name: React Sketch.app
-URL: http://airbnb.io/react-sketchapp/
+URL: https://react-sketchapp.airbnb.tech/
 Category:Other
 Tags:
 Description: Render React components to **Sketch**
@@ -726,7 +593,7 @@ Tags:
 Description: React components React for **interactive command-line apps**
 ---
 Name: FormatJS
-URL: https://formatjs.io/
+URL: https://formatjs.github.io/
 Category:i18n
 Tags:
 Description: libraries for internationalization (contains **react-intl** by yahoo)
@@ -738,16 +605,10 @@ Tags:
 Description: internationalization based on **i18next*
 ---
 Name: LinguiJS
-URL: https://lingui.js.org/ref/react.html
+URL: https://lingui.dev/
 Category:i18n
 Tags:
 Description: internationalization in Javascript
----
-Name: fbt
-URL: https://facebook.github.io/fbt/
-Category:i18n
-Tags:
-Description: internationalization library by facebook
 ---
 Name: aHooks
 URL: https://ahooks.js.org/
@@ -762,13 +623,13 @@ Tags:
 Description: Example hooks with source code examples
 ---
 Name: React Aria
-URL: https://react-spectrum.adobe.com/react-aria/index.html
+URL: https://react-aria.adobe.com/
 Category:Accessibility
 Tags:
 Description: Hooks that provides **accessible UI primitives** by Adobe
 ---
 Name: Apollo GraphQL Client
-URL: https://www.apollographql.com/docs/react/data/local-state/
+URL: https://www.apollographql.com/docs/react/local-state/local-state-management
 Category:(External) Statemanagement
 Tags:
 Description: React state in client-side GraphQL
@@ -791,13 +652,6 @@ Category:(External) Statemanagement
 Tags:
 Description: frictionless state management
 ---
-Name: Recoil
-URL: https://recoiljs.org/
-Category:(External) Statemanagement
-Tags:
-Description: statemanagement library for React (by Facebook)
----
-* [Recollect](https://github.com/davidgilbertson/react-recollect), a state management library for React, an alternative to Redux
 Name: Redux
 URL: https://redux.js.org/
 Category:(External) Statemanagement
@@ -805,7 +659,7 @@ Tags:
 Description: Predictable State Container
 ---
 Name: Redux Toolkit
-URL: https://redux-toolkit.js.org/
+URL: https://redux.js.org/toolkit/
 Category:(External) Statemanagement
 Tags:
 Description: official, opinionated, batteries-included toolset for efficient Redux
@@ -817,7 +671,7 @@ Tags:
 Description: **dataflow framework** based on the Flux architecture by Microsoft (works with **MobX**)
 ---
 Name: Stately
-URL: https://react-spectrum.adobe.com/react-stately/index.html
+URL: https://react-aria.adobe.com/
 Category:(External) Statemanagement
 Tags:
 Description: Hooks that provides cross-platform state management for your **design system**
@@ -829,7 +683,7 @@ Tags:
 Description: small statemanagement library 
 ---
 Name: RTK Query
-URL: https://redux-toolkit.js.org/rtk-query/overview
+URL: https://redux.js.org/toolkit/rtk-query/overview
 Category:Data Fetching
 Tags:
 Description: Data fetching for **Redux**
@@ -857,10 +711,4 @@ URL: https://dev.to/sm0ke/react-dashboards-open-source-apps-1c7j
 Category:Resources
 Tags:
 Description: List of React Dashboards Apps
----
-Name: UI Components
-URL: https://reactjs.org/community/ui-components.html
-Category:Resources
-Tags:
-Description: Amazing list of Components 
 ---

@@ -1,0 +1,138 @@
+# Libraries that are discontinued, archived or gone. Same format as components.txt
+Name: Audi
+URL: https://www.npmjs.com/package/@audi/audi-ui
+Category: Brand Design Systems
+Tags:
+Description: **Audi** design system
+---
+Name: Decathlon Vitamin
+URL: https://github.com/Decathlon/vitamin-web/tree/main/packages/sources/react
+Category: Brand Design Systems
+Tags:
+Description: **Decathlon** Vitamin Design System
+---
+Name: react-stripe-elements
+URL: https://github.com/stripe/react-stripe-elements
+Category: Brand Design Systems
+Tags:
+Description: React components for Stripe.js and **Stripe Elements**
+---
+Name: Shopify Polaris
+URL: https://polaris.shopify.com/
+Category: Brand Design Systems
+Tags:
+Description: **Shopify**’s product component library
+---
+Name: Clarity
+URL: https://core.clarity.design/get-started/
+Category:Component libraries and Design Systems
+Tags:
+Description: "enterprise-focused design system with a core design principle of inclusion" by VMware
+---
+Name: RBX
+URL: https://dfee.github.io/rbx/
+Category:Component libraries and Design Systems
+Tags:
+Description: **Bulma** UI Framework for React 
+---
+Name: React-Elemental
+URL: https://github.com/LINKIWI/react-elemental
+Category:Component libraries and Design Systems
+Tags:
+Description: Modern, flat UI library for React
+---
+Name: Rebass
+URL: https://github.com/rebassjs/rebass
+Category:Component libraries and Design Systems
+Tags:
+Description: Functional React UI component library, built with styled-components
+---
+Name: stitches
+URL: https://github.com/stitchesjs/stitches
+Category:"Headless" UI frameworks
+Tags:
+Description: Styling Library
+---
+Name: React Material Web Components
+URL: https://github.com/jamesmfriedman/rmwc
+Category:"Headless" UI frameworks
+Tags:Material-UI
+Description: React wrapper around Google **Material Design** Components
+---
+Name: MD Components
+URL: https://www.npmjs.com/package/md-components
+Category:"Headless" UI frameworks
+Tags:Material-UI
+Description: **Material Design** React Components
+---
+Name: Polythene
+URL: https://github.com/ArthurClemens/polythene
+Category:"Headless" UI frameworks
+Tags:Material-UI
+Description: Material Design component library
+---
+Name: React Grid
+URL: https://devexpress.github.io/devextreme-reactive/react/grid/
+Category:Data Grids and Tables
+Tags:
+Description: Grid for Bootstrap and Material-UI
+---
+Name: React Chart
+URL: https://devexpress.github.io/devextreme-reactive/react/chart/
+Category:Charts and Diagrams
+Tags:
+Description: React Chart for **Bootstrap and Material-UI**
+---
+Name: React Timeline
+URL: https://react-timeline.com
+Category:Specialized components
+Tags:
+Description: Responsive **Timeline** components for React
+---
+Name: react-animation
+URL: https://nearform.github.io/react-animation/
+Category:Animations
+Tags:
+Description: components and **pre-built animations**
+---
+Name: react-animations
+URL: https://github.com/FormidableLabs/react-animations
+Category:Animations
+Tags:
+Description: animations for **inline style libraries**
+---
+Name: fbt
+URL: https://facebook.github.io/fbt/
+Category:i18n
+Tags:
+Description: internationalization library by facebook
+---
+Name: Recoil
+URL: https://recoiljs.org/
+Category:(External) Statemanagement
+Tags:
+Description: statemanagement library for React (by Facebook)
+---
+Name: UI Components
+URL: https://reactjs.org/community/ui-components.html
+Category:Resources
+Tags:
+Description: Amazing list of Components 
+---
+Name: Workbench
+URL: https://workbench.gusto.com/
+Category: Brand Design Systems
+Tags:
+Description: Design system for **Gusto**'s platform
+---
+Name: Dell
+URL: https://www.delldesignsystem.com/
+Category: Brand Design Systems
+Tags:
+Description: Design Systems (React components currently only in backlog)
+---
+Name: React Foundation
+URL: https://github.com/digiaonline/react-foundation
+Category:Bootstrap and Foundation
+Tags:Foundation
+Description: React Components for ZURB **Foundation** Framework

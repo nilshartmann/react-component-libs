@@ -27,6 +27,11 @@ export default function Categories({ active }: CategoriesProps) {
           </LinkButton>
         );
       })}
+      <div className={"border-t-2 border-t-grey-2 mt-3 pt-1"}>
+        <LinkButton additionalClassnames={"text-center block"} to={"/archived"}>
+          Archived libraries
+        </LinkButton>
+      </div>
     </SidebarItem>
   );
 }

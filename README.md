@@ -18,6 +18,9 @@ contains four keys:
 - `Tags`: Not used yet. If you want, you can use the field to add comma separated tags that I will later use for more filtering.
 - `Description`: Short description of the library. Can contain markdown code and can be split up into multiple lines.
 
+Libraries that are discontinued, archived or gone are moved to `data/components-archived.txt` (same format). They are
+listed on the "Archived libraries" page.
+
 Please also do not forget to add your name and link to `data/contributors.txt`!
 
 # Contact

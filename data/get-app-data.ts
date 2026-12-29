@@ -16,6 +16,10 @@ export type IComponentData = {
 };
 
 const componentsFile = path.join(process.cwd(), "data/components.txt");
+const archivedComponentsFile = path.join(
+  process.cwd(),
+  "data/components-archived.txt",
+);
 console.log("componentsFile", componentsFile);
 
 function slugForCategory(title: string) {
@@ -26,7 +30,7 @@ function clean(t: string) {
   return t.replaceAll("(", "").replaceAll(")", "").replaceAll('"', "");
 }
 
-function loadComponentData() {
+function loadComponentData(file: string) {
   const componentDescriptions: IComponentData[] = [];
   const newDescription = () =>
     ({ tags: [], description: "" }) as Partial<IComponentData>;
@@ -47,7 +51,7 @@ function loadComponentData() {
   };
   // read contents of the file
 
-  const data = fs.readFileSync(componentsFile, { encoding: "utf-8" });
+  const data = fs.readFileSync(file, { encoding: "utf-8" });
 
   // split the contents by new line
   const lines = data.split(/\r?\n/);
@@ -103,9 +107,9 @@ export function categoryBySlugFilter(slug: string) {
   return (cat: ICategoryData) => slug === cat.slug;
 }
 
-function setupAppData(): ICategoryData[] {
+function setupAppData(file: string): ICategoryData[] {
   const allLibrariesTitle = "All libraries";
-  const componentDescriptions = loadComponentData();
+  const componentDescriptions = loadComponentData(file);
   const result: ICategoryData[] = [
     {
       title: allLibrariesTitle,
@@ -147,7 +151,14 @@ function setupAppData(): ICategoryData[] {
   return result;
 }
 
-const appData = setupAppData();
+const appData = setupAppData(componentsFile);
 export function getAppData() {
   return appData;
+}
+
+const archivedData = setupAppData(archivedComponentsFile).filter(
+  (category) => category.slug !== "",
+);
+export function getArchivedData() {
+  return archivedData;
 }
