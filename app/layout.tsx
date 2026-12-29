@@ -1,5 +1,6 @@
 import "./globals.css";
-import { Nunito_Sans } from "@next/font/google";
+import type { Metadata } from "next";
+import { Nunito_Sans } from "next/font/google";
 import PageHeader from "@/components/PageHeader";
 import { ReactNode } from "react";
 import ExternalLink from "@/components/ExternalLink";
@@ -11,20 +12,15 @@ const nunitoSans = Nunito_Sans({
   weight: ["200", "300", "400", "600", "700", "800", "900"],
 });
 
-export default function RootLayout({
-  children,
-  params,
-}: {
-  params: any;
-  children: ReactNode;
-}) {
+export const metadata: Metadata = {
+  title: "React Component Libs",
+  description: "Collection of libraries for React",
+  icons: "/favicon.ico",
+};
+
+export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en">
-      {/*
-        <head /> will contain the components returned by the nearest parent
-        head.tsx. Find out more at https://beta.nextjs.org/docs/api-reference/file-conventions/head
-      */}
-      <head />
       <body className="bg-white antialiased">
         <div className={`${nunitoSans.variable} font-sans`}>
           <div className="container mx-auto">

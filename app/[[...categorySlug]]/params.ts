@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 
 export type IPageParams = {
-  categorySlug: string[];
+  categorySlug?: string[];
 };
 
 export function getCategorySlug(params: IPageParams) {

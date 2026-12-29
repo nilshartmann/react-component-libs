@@ -10,13 +10,13 @@ export function generateStaticParams(): IPageParams[] {
   return slugs;
 }
 type CategoryPageProps = {
-  params: IPageParams;
+  params: Promise<IPageParams>;
 };
-export default function CategoryPage({ params }: CategoryPageProps) {
-  const categoryName = getCategorySlug(params);
+export default async function CategoryPage({ params }: CategoryPageProps) {
+  const categoryName = getCategorySlug(await params);
 
   const selectedCategory = getAppData().find(
-    categoryBySlugFilter(categoryName)
+    categoryBySlugFilter(categoryName),
   );
 
   if (!selectedCategory) {

@@ -23,7 +23,7 @@ export default function LinkButton({
         "rounded border-main text-main hover:cursor-pointer hover:border-primary hover:bg-primary hover:text-white",
         { "mt-2 mb-2 border-2 p-2 text-base": !small },
         { "mt-1 border-2 py-1 px-3 text-sm": small },
-        additionalClassnames
+        additionalClassnames,
       )}
       prefetch={false}
       href={to}

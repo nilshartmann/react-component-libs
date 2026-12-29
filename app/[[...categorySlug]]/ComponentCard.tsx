@@ -30,7 +30,7 @@ export default async function ComponentCard({ component }: CategoryProps) {
           </LinkButton>
         </div>
 
-        <p dangerouslySetInnerHTML={{ __html: descriptionHtml.toString() }} />
+        <div dangerouslySetInnerHTML={{ __html: descriptionHtml.toString() }} />
       </div>
     </Container>
   );

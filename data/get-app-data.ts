@@ -29,7 +29,7 @@ function clean(t: string) {
 function loadComponentData() {
   const componentDescriptions: IComponentData[] = [];
   const newDescription = () =>
-    ({ tags: [], description: "" } as Partial<IComponentData>);
+    ({ tags: [], description: "" }) as Partial<IComponentData>;
   let currentDescription = newDescription();
 
   const storeCurrentPost = () => {
@@ -40,7 +40,7 @@ function loadComponentData() {
       currentDescription.url
     ) {
       componentDescriptions.push(
-        currentDescription as unknown as IComponentData
+        currentDescription as unknown as IComponentData,
       );
     }
     currentDescription = newDescription();
@@ -136,8 +136,8 @@ function setupAppData(): ICategoryData[] {
     r1.title === allLibrariesTitle
       ? -1
       : r2.title === allLibrariesTitle
-      ? 1
-      : clean(r1.title).localeCompare(clean(r2.title))
+        ? 1
+        : clean(r1.title).localeCompare(clean(r2.title)),
   );
 
   result.forEach((r) => {

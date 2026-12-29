@@ -5,12 +5,12 @@ import { ReactNode } from "react";
 import Contributors from "@/app/[[...categorySlug]]/Contributors";
 
 type LayoutProps = {
-  params: IPageParams;
+  params: Promise<IPageParams>;
   children: ReactNode;
 };
 
-export default function Layout({ params, children }: LayoutProps) {
-  const categorySlug = getCategorySlug(params);
+export default async function Layout({ params, children }: LayoutProps) {
+  const categorySlug = getCategorySlug(await params);
 
   return (
     <TwoColumnLayout>
